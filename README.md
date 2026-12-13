@@ -21,6 +21,7 @@ Technical Skills
 
 - [Programming Foundations](https://github.com/farhanmanzoor-ai/programming-foundations)
 - [Python Intermediate](https://github.com/farhanmanzoor-ai/python-intermediate)
+- https://github.com/farhanmanzoor-ai/python-intermediate/blob/main/calculator
 - https://github.com/farhanmanzoor-ai/programming-foundations/tree/main/student-grade-management-system
 
 Connect With Me
