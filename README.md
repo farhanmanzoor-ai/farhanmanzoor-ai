@@ -17,11 +17,10 @@ Technical Skills
 - Computer Science: Data Structures
 - Tools: VS Code, Git, GitHub, MS Excel
 
-Projects
+### Projects
 
-- 🧮 Python Command-Line Calculator
-- 🐍 Python Programming Foundations
-- 📂 Python Practice and Mini Projects
+- [Programming Foundations](https://github.com/farhanmanzoor-ai/programming-foundations)
+- [Python Intermediate](https://github.com/farhanmanzoor-ai/python-intermediate)
 
 Connect With Me
 
